@@ -1,0 +1,14 @@
+[
+  { "id": "c-001", "name": "Electronics" },
+  { "id": "c-002", "name": "Fashion" },
+  { "id": "c-003", "name": "Sports" },
+  { "id": "c-004", "name": "Home & Kitchen" },
+  { "id": "c-005", "name": "Beauty" },
+  { "id": "c-006", "name": "Health & Wellness" },
+  { "id": "c-007", "name": "Furniture" },
+  { "id": "c-008", "name": "Accessories" },
+  { "id": "c-009", "name": "Books & Stationery" },
+  { "id": "c-010", "name": "Toys & Games" },
+  { "id": "c-011", "name": "Automotive" },
+  { "id": "c-012", "name": "Pet Supplies" }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "o-001",
+    "userId": "u-001",
+    "items": [
+      { "productId": "p-001", "quantity": 1 },
+      { "productId": "p-003", "quantity": 2 }
+    ],
+    "status": "delivered",
+    "createdAt": "2026-01-01T09:00:00.000Z"
+  }
+]
